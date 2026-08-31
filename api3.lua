@@ -113,7 +113,7 @@ TextLabel.Size = UDim2.new(0, 100, 0, 28)
 
 TextLabel.Font = Enum.Font.Michroma
 
-TextLabel.Text = "KitK4t Fly gui"
+TextLabel.Text = "Lola Fly gui"
 
 TextLabel.TextColor3 = Color3.fromRGB(0, 0, 0)
 
@@ -275,7 +275,7 @@ game:GetService("StarterGui"):SetCore("SendNotification", {
 
  Title = "FLY GUI MODDED";
 
- Text = "Fly gui Modded v1 by Bazuka";
+ Text = "Fly gui Modded v1 by Niri";
 
  Icon = "rbxthumb://type=Asset&id=5107182114&w=150&h=150"})
 
